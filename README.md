@@ -1,1 +1,1 @@
-# ATTR-CM-Race
+Please read DOC-01-README.txt
